@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062010072969",
+    "project_id": "app-projeto-comida-gabriel",
+    "storage_bucket": "app-projeto-comida-gabriel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062010072969:android:90cfe118286bb884ad3b58",
+        "android_client_info": {
+          "package_name": "com.example.flutter_comida_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSCGdGsS4BgLLQL_rwPZkFZ3pO8lgeYIw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
